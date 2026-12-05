@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://athar-poetry.com/sitemap.xml
+Disallow: /test-fonts/
